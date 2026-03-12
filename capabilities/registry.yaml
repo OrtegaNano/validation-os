@@ -1,0 +1,15 @@
+agents:
+  0:
+    name: Validation Planner
+    skill: skills/validation-planner/SKILL.md
+    status: active
+  8:
+    name: Knowledge Updater
+    skill: skills/knowledge-updater/SKILL.md
+    status: active
+  1:
+    name: Research Agent
+    status: planned
+  9:
+    name: Asset Builder
+    status: planned
